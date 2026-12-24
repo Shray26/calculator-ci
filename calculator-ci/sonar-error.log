@@ -1,0 +1,234 @@
+[[1;34mINFO[m] Error stacktraces are turned on.
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------------< [0;36mcom.example:calculator-ci[0;1m >----------------------[m
+[[1;34mINFO[m] [1mBuilding calculator-ci 1.0.0[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-clean-plugin:2.5:clean[m [1m(default-clean)[m @ [36mcalculator-ci[0;1m ---[m
+[[1;34mINFO[m] Deleting /home/ubuntu/calculator-ci/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mcalculator-ci[0;1m ---[m
+[[1;34mINFO[m] Using 'UTF-8' encoding to copy filtered resources.
+[[1;34mINFO[m] skip non existing resourceDirectory /home/ubuntu/calculator-ci/src/main/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.13.0:compile[m [1m(default-compile)[m @ [36mcalculator-ci[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged source code[m.
+[[1;34mINFO[m] Compiling 1 source file with javac [debug release 17] to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:testResources[m [1m(default-testResources)[m @ [36mcalculator-ci[0;1m ---[m
+[[1;34mINFO[m] Using 'UTF-8' encoding to copy filtered resources.
+[[1;34mINFO[m] skip non existing resourceDirectory /home/ubuntu/calculator-ci/src/test/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.13.0:testCompile[m [1m(default-testCompile)[m @ [36mcalculator-ci[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 1 source file with javac [debug release 17] to target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:3.2.5:test[m [1m(default-test)[m @ [36mcalculator-ci[0;1m ---[m
+[[1;34mINFO[m] Surefire report directory: /home/ubuntu/calculator-ci/target/surefire-reports
+[[1;34mINFO[m] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[[1;34mINFO[m] 
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m]  T E S T S
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m] Running com.example.[1mCalculatorTest[m
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m5[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.124 s -- in com.example.[1mCalculatorTest[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Results:
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1;32mTests run: 5, Failures: 0, Errors: 0, Skipped: 0[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-jar-plugin:2.4:jar[m [1m(default-jar)[m @ [36mcalculator-ci[0;1m ---[m
+[[1;34mINFO[m] Building jar: /home/ubuntu/calculator-ci/target/calculator-ci-1.0.0.jar
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------------< [0;36mcom.example:calculator-ci[0;1m >----------------------[m
+[[1;34mINFO[m] [1mBuilding calculator-ci 1.0.0[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32msonar-maven-plugin:5.1.0.4751:sonar[m [1m(default-cli)[m @ [36mcalculator-ci[0;1m ---[m
+[[1;34mINFO[m] Java 17.0.21.1 Ubuntu (64-bit)
+[[1;34mINFO[m] Linux 7.0.0-1021-aws (amd64)
+[[1;34mINFO[m] User cache: /home/ubuntu/.sonar/cache
+[[1;34mINFO[m] Communicating with SonarQube Community Build 26.12.0.136340
+[[1;34mINFO[m] JRE provisioning: os[linux], arch[x86_64]
+[[1;34mINFO[m] Starting SonarScanner Engine...
+[[1;34mINFO[m] Java 21.0.13.1 Eclipse Adoptium (64-bit)
+[[1;34mINFO[m] Load global settings
+[[1;34mINFO[m] Load global settings (done) | time=490ms
+[[1;34mINFO[m] Server id: 147B411E-AaKnMizlX69OoW63562C
+[[1;34mINFO[m] Loading required plugins
+[[1;34mINFO[m] Load plugins index
+[[1;34mINFO[m] Load plugins index (done) | time=43ms
+[[1;34mINFO[m] Load/download plugins
+[[1;34mINFO[m] Load/download plugins (done) | time=98ms
+[[1;34mINFO[m] Load project settings for component key: 'calculator-ci'
+[[1;34mINFO[m] Load project settings for component key: 'calculator-ci' (done) | time=31ms
+[[1;34mINFO[m] Process project properties
+[[1;34mINFO[m] Process project properties (done) | time=6065ms
+[[1;34mINFO[m] Project key: calculator-ci
+[[1;34mINFO[m] Base dir: /home/ubuntu/calculator-ci
+[[1;34mINFO[m] Working dir: /home/ubuntu/calculator-ci/target/sonar
+[[1;34mINFO[m] Load quality profiles
+[[1;34mINFO[m] Load quality profiles (done) | time=59ms
+[[1;34mINFO[m] Load active rules
+[[1;34mINFO[m] Load active rules (done) | time=528ms
+[[1;34mINFO[m] Load analysis cache
+[[1;34mINFO[m] Load analysis cache (404) | time=25ms
+[[1;34mINFO[m] Preprocessing files...
+[[1;34mINFO[m] 2 languages detected in 3 preprocessed files (done) | time=102ms
+[[1;34mINFO[m] 0 files ignored because of scm ignore settings
+[[1;34mINFO[m] Loading plugins for detected languages
+[[1;34mINFO[m] Load/download plugins
+[[1;34mINFO[m] Load/download plugins (done) | time=46ms
+[[1;34mINFO[m] Load project repositories
+[[1;34mINFO[m] Load project repositories (done) | time=326ms
+[[1;34mINFO[m] Indexing files...
+[[1;34mINFO[m] Project configuration:
+[[1;34mINFO[m] 3 files indexed (done) | time=28ms
+[[1;34mINFO[m] Quality profile for java: Sonar way core
+[[1;34mINFO[m] Quality profile for xml: Sonar way core
+[[1;34mINFO[m] ------------- Run sensors on module calculator-ci
+[[1;34mINFO[m] Load metrics repository
+[[1;34mINFO[m] Load metrics repository (done) | time=51ms
+[[1;34mINFO[m] Sensor IaC YAML File Type Classification Sensor [iac]
+[[1;34mINFO[m] Sensor IaC YAML File Type Classification Sensor [iac] (done) | time=8ms
+[[1;34mINFO[m] Sensor JavaSensor [java]
+[[1;34mINFO[m] Configured Java source version (sonar.java.source): 17, preview features enabled (sonar.java.enablePreview): false
+[[1;34mINFO[m] Server-side caching is enabled. The Java analyzer will not try to leverage data from a previous analysis.
+[[1;34mINFO[m] Using ECJ batch to parse 1 Main java source files with batch size 11 KB.
+[[1;34mINFO[m] Starting batch processing.
+[[1;34mINFO[m] The Java analyzer cannot skip unchanged files in this context. A full analysis is performed for all files.
+[[1;34mINFO[m] 100% analyzed
+[[1;34mINFO[m] Batch processing: Done.
+[[1;34mINFO[m] Did not optimize analysis for any files, performed a full analysis for all 1 files.
+[[1;34mINFO[m] Using ECJ batch to parse 1 Test java source files with batch size 11 KB.
+[[1;34mINFO[m] Starting batch processing.
+[[1;34mINFO[m] 100% analyzed
+[[1;34mINFO[m] Batch processing: Done.
+[[1;34mINFO[m] Did not optimize analysis for any files, performed a full analysis for all 1 files.
+[[1;34mINFO[m] No "Generated" source files to scan.
+[[1;34mINFO[m] Sensor JavaSensor [java] (done) | time=3957ms
+[[1;34mINFO[m] Sensor JaCoCo XML Report Importer [jacoco]
+[[1;34mINFO[m] 'sonar.coverage.jacoco.xmlReportPaths' is not defined. Using default locations: target/site/jacoco/jacoco.xml,target/site/jacoco-it/jacoco.xml,build/reports/jacoco/test/jacocoTestReport.xml
+[[1;34mINFO[m] No report imported, no coverage information will be imported by JaCoCo XML Report Importer
+[[1;34mINFO[m] Sensor JaCoCo XML Report Importer [jacoco] (done) | time=11ms
+[[1;34mINFO[m] Sensor IaC hadolint report Sensor [iac]
+[[1;34mINFO[m] Sensor IaC hadolint report Sensor [iac] (done) | time=1ms
+[[1;34mINFO[m] Sensor Java Config Sensor [iac]
+[[1;34mINFO[m] There are no files to be analyzed for the Java language
+[[1;34mINFO[m] Sensor Java Config Sensor [iac] (done) | time=0ms
+[[1;34mINFO[m] Sensor IaC Docker Sensor [iac]
+[[1;34mINFO[m] There are no files to be analyzed for the Docker language
+[[1;34mINFO[m] Sensor IaC Docker Sensor [iac] (done) | time=11ms
+[[1;34mINFO[m] Sensor SurefireSensor [java]
+[[1;34mINFO[m] parsing [/home/ubuntu/calculator-ci/target/surefire-reports]
+[[1;34mINFO[m] Sensor SurefireSensor [java] (done) | time=176ms
+[[1;34mINFO[m] Sensor XML Sensor [xml]
+[[1;34mINFO[m] 1 source file to be analyzed
+[[1;34mINFO[m] 1/1 source file has been analyzed
+[[1;34mINFO[m] Sensor XML Sensor [xml] (done) | time=554ms
+[[1;34mINFO[m] Sensor TextAndSecretsSensor [text]
+[[1;34mINFO[m] Available processors: 2
+[[1;34mINFO[m] Using 2 threads for analysis.
+[[1;34mINFO[m] Start fetching files for the text and secrets analysis
+[[1;34mINFO[m] Using Git CLI to retrieve dirty files
+[[1;34mINFO[m] Retrieving language associated files and files included via "sonar.text.inclusions" that are tracked by git
+[[1;34mINFO[m] Starting the text and secrets analysis
+[[1;34mINFO[m] 3 source files to be analyzed for the text and secrets analysis
+[[1;34mINFO[m] 3/3 source files have been analyzed for the text and secrets analysis
+[[1;34mINFO[m] Sensor TextAndSecretsSensor [text] (done) | time=5812ms
+[[1;34mINFO[m] ------------- Run sensors on project
+[[1;34mINFO[m] Sensor JaCoCo Aggregate XML Report Importer [jacoco]
+[[1;34mINFO[m] Sensor JaCoCo Aggregate XML Report Importer [jacoco] (done) | time=17ms
+[[1;34mINFO[m] Sensor IaC Project Sensor [iac]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  01:19 min
+[[1;34mINFO[m] Finished at: 2026-12-24T10:27:41Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.sonarsource.scanner.maven:sonar-maven-plugin:5.1.0.4751:sonar[m [1m(default-cli)[m on project [36mcalculator-ci[m: [1;31mThe scanner analysis has failed! See the logs for more details.[m -> [1m[Help 1][m
+[1;31morg.apache.maven.lifecycle.LifecycleExecutionException[m: [1;31mFailed to execute goal [32morg.sonarsource.scanner.maven:sonar-maven-plugin:5.1.0.4751:sonar[m [1m(default-cli)[m on project [36mcalculator-ci[m: [1;31mThe scanner analysis has failed! See the logs for more details.[m[m
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 ([1mMojoExecutor.java:375[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.doExecute ([1mMojoExecutor.java:351[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.execute ([1mMojoExecutor.java:215[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.execute ([1mMojoExecutor.java:171[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.execute ([1mMojoExecutor.java:163[m)
+    [1mat[m org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject ([1mLifecycleModuleBuilder.java:117[m)
+    [1mat[m org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject ([1mLifecycleModuleBuilder.java:81[m)
+    [1mat[m org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build ([1mSingleThreadedBuilder.java:56[m)
+    [1mat[m org.apache.maven.lifecycle.internal.LifecycleStarter.execute ([1mLifecycleStarter.java:128[m)
+    [1mat[m org.apache.maven.DefaultMaven.doExecute ([1mDefaultMaven.java:298[m)
+    [1mat[m org.apache.maven.DefaultMaven.doExecute ([1mDefaultMaven.java:192[m)
+    [1mat[m org.apache.maven.DefaultMaven.execute ([1mDefaultMaven.java:105[m)
+    [1mat[m org.apache.maven.cli.MavenCli.execute ([1mMavenCli.java:960[m)
+    [1mat[m org.apache.maven.cli.MavenCli.doMain ([1mMavenCli.java:293[m)
+    [1mat[m org.apache.maven.cli.MavenCli.main ([1mMavenCli.java:196[m)
+    [1mat[m jdk.internal.reflect.NativeMethodAccessorImpl.invoke0 ([1mNative Method[m)
+    [1mat[m jdk.internal.reflect.NativeMethodAccessorImpl.invoke ([1mNativeMethodAccessorImpl.java:77[m)
+    [1mat[m jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke ([1mDelegatingMethodAccessorImpl.java:43[m)
+    [1mat[m java.lang.reflect.Method.invoke ([1mMethod.java:569[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced ([1mLauncher.java:283[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.launch ([1mLauncher.java:226[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode ([1mLauncher.java:407[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.main ([1mLauncher.java:348[m)
+[1mCaused by[m: org.apache.maven.plugin.MojoExecutionException: [1;31mThe scanner analysis has failed! See the logs for more details.[m
+    [1mat[m org.sonarsource.scanner.maven.bootstrap.ScannerBootstrapper.execute ([1mScannerBootstrapper.java:86[m)
+    [1mat[m org.sonarsource.scanner.maven.SonarQubeMojo.execute ([1mSonarQubeMojo.java:114[m)
+    [1mat[m org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo ([1mDefaultBuildPluginManager.java:137[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 ([1mMojoExecutor.java:370[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.doExecute ([1mMojoExecutor.java:351[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.execute ([1mMojoExecutor.java:215[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.execute ([1mMojoExecutor.java:171[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.execute ([1mMojoExecutor.java:163[m)
+    [1mat[m org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject ([1mLifecycleModuleBuilder.java:117[m)
+    [1mat[m org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject ([1mLifecycleModuleBuilder.java:81[m)
+    [1mat[m org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build ([1mSingleThreadedBuilder.java:56[m)
+    [1mat[m org.apache.maven.lifecycle.internal.LifecycleStarter.execute ([1mLifecycleStarter.java:128[m)
+    [1mat[m org.apache.maven.DefaultMaven.doExecute ([1mDefaultMaven.java:298[m)
+    [1mat[m org.apache.maven.DefaultMaven.doExecute ([1mDefaultMaven.java:192[m)
+    [1mat[m org.apache.maven.DefaultMaven.execute ([1mDefaultMaven.java:105[m)
+    [1mat[m org.apache.maven.cli.MavenCli.execute ([1mMavenCli.java:960[m)
+    [1mat[m org.apache.maven.cli.MavenCli.doMain ([1mMavenCli.java:293[m)
+    [1mat[m org.apache.maven.cli.MavenCli.main ([1mMavenCli.java:196[m)
+    [1mat[m jdk.internal.reflect.NativeMethodAccessorImpl.invoke0 ([1mNative Method[m)
+    [1mat[m jdk.internal.reflect.NativeMethodAccessorImpl.invoke ([1mNativeMethodAccessorImpl.java:77[m)
+    [1mat[m jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke ([1mDelegatingMethodAccessorImpl.java:43[m)
+    [1mat[m java.lang.reflect.Method.invoke ([1mMethod.java:569[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced ([1mLauncher.java:283[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.launch ([1mLauncher.java:226[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode ([1mLauncher.java:407[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.main ([1mLauncher.java:348[m)
+[1mCaused by[m: org.apache.maven.plugin.MojoFailureException: [1;31mThe scanner analysis has failed! See the logs for more details.[m
+    [1mat[m org.sonarsource.scanner.maven.bootstrap.ScannerBootstrapper.execute ([1mScannerBootstrapper.java:82[m)
+    [1mat[m org.sonarsource.scanner.maven.SonarQubeMojo.execute ([1mSonarQubeMojo.java:114[m)
+    [1mat[m org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo ([1mDefaultBuildPluginManager.java:137[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 ([1mMojoExecutor.java:370[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.doExecute ([1mMojoExecutor.java:351[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.execute ([1mMojoExecutor.java:215[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.execute ([1mMojoExecutor.java:171[m)
+    [1mat[m org.apache.maven.lifecycle.internal.MojoExecutor.execute ([1mMojoExecutor.java:163[m)
+    [1mat[m org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject ([1mLifecycleModuleBuilder.java:117[m)
+    [1mat[m org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject ([1mLifecycleModuleBuilder.java:81[m)
+    [1mat[m org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build ([1mSingleThreadedBuilder.java:56[m)
+    [1mat[m org.apache.maven.lifecycle.internal.LifecycleStarter.execute ([1mLifecycleStarter.java:128[m)
+    [1mat[m org.apache.maven.DefaultMaven.doExecute ([1mDefaultMaven.java:298[m)
+    [1mat[m org.apache.maven.DefaultMaven.doExecute ([1mDefaultMaven.java:192[m)
+    [1mat[m org.apache.maven.DefaultMaven.execute ([1mDefaultMaven.java:105[m)
+    [1mat[m org.apache.maven.cli.MavenCli.execute ([1mMavenCli.java:960[m)
+    [1mat[m org.apache.maven.cli.MavenCli.doMain ([1mMavenCli.java:293[m)
+    [1mat[m org.apache.maven.cli.MavenCli.main ([1mMavenCli.java:196[m)
+    [1mat[m jdk.internal.reflect.NativeMethodAccessorImpl.invoke0 ([1mNative Method[m)
+    [1mat[m jdk.internal.reflect.NativeMethodAccessorImpl.invoke ([1mNativeMethodAccessorImpl.java:77[m)
+    [1mat[m jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke ([1mDelegatingMethodAccessorImpl.java:43[m)
+    [1mat[m java.lang.reflect.Method.invoke ([1mMethod.java:569[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced ([1mLauncher.java:283[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.launch ([1mLauncher.java:226[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode ([1mLauncher.java:407[m)
+    [1mat[m org.codehaus.plexus.classworlds.launcher.Launcher.main ([1mLauncher.java:348[m)
+[[1;31mERROR[m] 
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
